@@ -1,16 +1,18 @@
-## Hi there 👋
+## Daniel Levitan
 
-<!--
-**daniel-levitan/daniel-levitan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electronic engineer and MSc in Computer Science, now focused on 
+systems programming — the kind of work that happens close to the 
+metal, far from frameworks.
 
-Here are some ideas to get you started:
+My projects tend to involve C and C++: building things from scratch,
+understanding what's underneath, caring about performance and 
+correctness. I also work with Go and Python when the problem calls 
+for it, and I have a soft spot for assembly.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I work on:**
+- Systems programming (C, C++)
+- Game/simulation engines
+- Shell and OS-level tooling
+- gRPC and networked systems
+
+**Tools:** GDB, Make, SDL2, gRPC
